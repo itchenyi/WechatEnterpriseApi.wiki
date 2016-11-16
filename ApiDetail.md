@@ -75,7 +75,7 @@ Post: http://coreos.me/api/$app_name/user
 Response(Json)
 {
 	"name": "测试账号",
-	"weixinid": "touzhijiagg",
+	"weixinid": "itchenyi",
 	"department": [1, 2]
 }
 ```
@@ -88,7 +88,7 @@ Delete: http://coreos.me/api/$app_name/user
 
 Body(Json)
 {
-	"weixinid": "touzhijiagg"
+	"weixinid": "itchenyi"
 }
 ```
 
